@@ -1,0 +1,27 @@
+@baseUrl = http://localhost:3000
+
+POST {{baseUrl}}/prompt
+content-type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJpYXQiOjE3NzAyNzk5NDAsImV4cCI6MTc3MDM2NjM0MH0.beb02f0BXs3e6ERR7_jE4nP0MZPxNBelNFFkkpKMZxs
+
+{
+    "prompt": "En une phrase, quelle est la couleur du ciel ?"
+}
+###
+POST {{baseUrl}}/prompt/spellcheck
+content-type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJpYXQiOjE3NzAyNzk5NDAsImV4cCI6MTc3MDM2NjM0MH0.beb02f0BXs3e6ERR7_jE4nP0MZPxNBelNFFkkpKMZxs
+
+{
+    "prompt": "Salut, c'est moi, Loïc."
+}
+
+###
+POST {{baseUrl}}/prompt/translate
+content-type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJpYXQiOjE3NzAyNzk5NDAsImV4cCI6MTc3MDM2NjM0MH0.beb02f0BXs3e6ERR7_jE4nP0MZPxNBelNFFkkpKMZxs
+
+{
+    "text": "Bonjour, comment allez-vous ?",
+    "lang": "anglais"
+}
